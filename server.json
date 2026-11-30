@@ -2,13 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.restosignals/restosignals",
   "title": "RestoSignals",
-  "description": "Pre-opening US restaurant and bar leads, scored from liquor, permit and business filings.",
-  "version": "1.0.0",
+  "description": "US restaurants and bars 1-6 months before opening, scored, with owner contact; license lookup.",
+  "version": "1.1.0",
   "websiteUrl": "https://restosignals.com",
   "repository": {
     "url": "https://github.com/paperandbeyond23-gif/restosignals-mcp",
     "source": "github"
   },
+  "icons": [
+    {
+      "src": "https://restosignals.com/restosignals-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,8 +23,8 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "RestoSignals API key (free at restosignals.com/signup)",
-          "isRequired": true,
+          "description": "Optional. OAuth 2.1 sign-in works without it; clients that can't sign in send a key from restosignals.com/signup",
+          "isRequired": false,
           "isSecret": true
         }
       ]
