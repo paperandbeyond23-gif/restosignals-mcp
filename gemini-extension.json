@@ -1,0 +1,11 @@
+{
+  "name": "restosignals",
+  "version": "1.1.0",
+  "description": "US restaurants and bars 1-6 months before they open, scored from public liquor, permit and business filings, plus liquor-license lookup.",
+  "mcpServers": {
+    "restosignals": {
+      "httpUrl": "https://api.restosignals.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
