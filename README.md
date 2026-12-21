@@ -1,4 +1,6 @@
 # RestoSignals MCP — restaurants and bars before they open
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-paperandbeyond23-gif-restosignals-mcp-7d7b8e55/badge.svg)](https://www.tensorblock.co/mcp/servers/github-paperandbeyond23-gif-restosignals-mcp-7d7b8e55)
+
 
 Remote MCP server, REST API and agent skill for **pre-opening restaurant leads in the US**.
 RestoSignals fuses public liquor-license applications, food-service permits and new-business
